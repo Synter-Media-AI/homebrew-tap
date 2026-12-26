@@ -15,7 +15,16 @@ class SynterMcp < Formula
   test do
     assert_match version.to_s, shell_output("#{bin}/synter-mcp --version")
 
-    init_request = '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2024-11-05","capabilities":{},"clientInfo":{"name":"homebrew-test","version":"1.0.0"}}}'
+    init_request = {
+      jsonrpc: "2.0",
+      id:      1,
+      method:  "initialize",
+      params:  {
+        protocolVersion: "2024-11-05",
+        capabilities:    {},
+        clientInfo:      { name: "homebrew-test", version: "1.0.0" },
+      },
+    }.to_json
     output = pipe_output("#{bin}/synter-mcp --stdio", "#{init_request}\n", 0)
     assert_match "synter-mcp", output
   end
