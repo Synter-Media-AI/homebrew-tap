@@ -37,7 +37,7 @@ Pass `--all` to also initialize global config files for Windsurf, Cline, and Cod
 synter-mcp init --yes --all
 ```
 
-Start free (`$0.00`, no credit card required) with 15 zero-account local marketing tools plus the server-backed campaign audit and benchmark (`audit_and_benchmark_account`). Live campaign writes and remote/production execution include a 7-day trial on SOLO (`$20/mo`), TEAM (`$149/mo`), and SCALE (`$500/mo`) with `0%` of ad spend markup.
+Start free (`$0.00`, no credit card required) with 15 zero-account local marketing tools plus the server-backed campaign audit and benchmark (`audit_and_benchmark_account`). All paid plans — SOLO (`$20/mo`), TEAM (`$149/mo`), and SCALE (`$500/mo`) — include **unlimited `$0.00` routine ad writes & campaign launches** (pause/enable, budgets, bids, keywords, negatives, status, ad copy) across 30+ ad platforms with `0%` of ad spend markup and a 7-day trial. Credits apply only to heavy AI compute (image/video/landing-page generation) and 3rd-party data/enrichment. Python / `uvx` users can also run `uvx synter-ads-mcp` directly from PyPI, and CI teams can wire an automated PR growth gate via `synter-mcp init --ci`.
 
 ### Upgrade
 

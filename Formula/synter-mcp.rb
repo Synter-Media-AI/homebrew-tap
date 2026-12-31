@@ -1,8 +1,8 @@
 class SynterMcp < Formula
   desc "Open-source MCP server for 30+ ad platforms"
   homepage "https://synterai.com/mcp"
-  url "https://registry.npmjs.org/@synterai/mcp-server/-/mcp-server-1.4.28.tgz"
-  sha256 "303ccd674a4ef306b7c5fe69836c7b13b99632323695dea0359083c13e048ff3"
+  url "https://registry.npmjs.org/@synterai/mcp-server/-/mcp-server-1.4.33.tgz"
+  sha256 "bf4e3935d8b209692d48776fdb385e7560729c3cf65d541c1bbd5ce69fea733a"
   license "MIT"
 
   depends_on "node"
